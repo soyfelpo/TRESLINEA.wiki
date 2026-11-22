@@ -136,11 +136,7 @@ mvn test
 
 Este comando ejecuta las pruebas unitarias del proyecto.
 
-## 8. Documentación
-
-Los requerimientos funcionales, no funcionales, el objetivo y el alcance del sistema se encuentran documentados en el archivo [[REQUERIMIENTOS.md](https://github.com/soyfelpo/TRESLINEA/wiki/tres-en-linea/REQUERIMIENTOS.md)](REQUERIMIENTOS.md).
-
-## 9. Autores y asesor
+## 8. Autores y asesor
 
 **Autores:**
 - Duvan Leon — [[@soyfelpo](https://github.com/soyfelpo)](https://github.com/soyfelpo)
