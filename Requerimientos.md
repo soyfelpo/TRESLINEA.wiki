@@ -1,5 +1,4 @@
-<html>
-<body>
+
 <!--StartFragment--><h2><span><strong>1. Requerimientos funcionales</strong></span></h2><div><div>
 ID | Requerimiento
 -- | --
@@ -12,6 +11,3 @@ RF-06 | El sistema debe guardar los resultados de las partidas en Supabase.
 RF-07 | El sistema debe mostrar un ranking con las estadísticas de los jugadores.
 RF-08 | El sistema debe permitir consultar las estadísticas personales mediante la sección Mi Perfil.
 
-</div></div><!--EndFragment-->
-</body>
-</html>
